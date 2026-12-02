@@ -95,8 +95,8 @@ Emulators Supported | ✅ | ✅ | ✅
 
 |   | AmigaVision | AGS&nbsp;3 | PiMiga&nbsp;5
 |---|:-----------:|:----------:|:------------:
-Download Size | 9&#8209;10&nbsp;GB | <br>17&#8209;34&nbsp;GB<br> [^8] | 37&nbsp;GB
-Installed size | 16&nbsp;GB | <br>30&#8209;52&nbsp;GB<br> [^9] | 57&nbsp;GB
+Download Size | 2&#8209;10&nbsp;GB | <br>17&#8209;34&nbsp;GB<br> [^8] | 37&nbsp;GB
+Installed size | 4&#8209;16&nbsp;GB | <br>30&#8209;52&nbsp;GB<br> [^9] | 57&nbsp;GB
 Duplicate-Free Game Library [^11] | ✅ | ❌ | ❌
 Curated Game Lists [^26] | ✅ | ❌ | ❌
 Open Source License | ✅ | ❌ | ❌
