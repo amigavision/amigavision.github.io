@@ -3,7 +3,7 @@ title: AmigaVision vs. Other Setups
 description: How does AmigaVision differ from other Amiga setups?
 ---
 
-[AmigaVision] is the ultimate Amiga games *&* demo scene setup for MiSTer *&* Pocket FPGAs, Raspberry Pi + emulators — and Amiga 1200, 4000 *&* CD32.
+[AmigaVision] is The ultimate Amiga games <i>&amp;</i> demo scene collection for emulators, MiSTer&nbsp;<i>&amp;</i>&nbsp;Pocket FPGAs, Raspberry Pi&#8202;—&#8202;and real Amiga hardware.
 
 It prioritizes low latency, correctness, and consistency across real hardware, FPGA, and emulation — with minimal setup time and a single unified distribution.
 
