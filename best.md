@@ -56,7 +56,7 @@ At the typical asking price, both MiSTer and Raspberry Pi–based solutions outp
 
 As for [TheA1200], Retro Games Ltd. would not divulge any specifications of the computer, while still taking pre-order money for many months — which was always a bad sign. Sadly, in December 2026, we were proven right, and got the final confirmation that it is just the same TheA500 Mini hardware (with updated software) in a full-size case with a keyboard.
 
-Both of these products are more properly thought of as a product for a toy store, something you would give to someone that hasn't thought about an Amiga in a long time and wants to spend a short time reconnecting with it — not as a long-term setup. It is not a good or representative Amiga experience.
+Both of these products are more properly thought of as a product for a toy store, something you would give to someone that hasn't thought about an Amiga in a long time and wants to spend a short time reconnecting with it — not as a long-term setup. They are not a good or representative Amiga experience.
 
 ## A600GS *&* A1200NG *&* A4000NG {#gs-ng}
 
