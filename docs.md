@@ -414,12 +414,6 @@ Unless you are using the "Arcadia Systems" games (see below), no. On the Commodo
 
 The MiSTer core will handle these mappings for you, and joystick port configuration is pretty much never the reason you can't start or control a given game. It's way more likely that you have to hit the space bar, F1, or click a mouse button to get the game started. If you're stuck, look up the controls for a given game in an online manual — which is always a good idea anyway, as there are often additional keyboard or mouse controls needed for a given game for full enjoyment.
 
-### Are there any plans to support original Amiga 500, Amiga 600, Amiga 1000, Amiga 2000 or Amiga 3000 hardware? {#orighardware}
-
-We are considering it, but AmigaVision is currently AGA-only and requires at least a 68020 processor. Unless you have added a fair bit of upgrades to these systems, using the AmigaVision setup would be an exercise in frustration, and we also don't have the real hardware to test with when we do a release. 
-
-We welcome contributions, though — so if you're interested in maintaining this part of the AmigaVision setup scripts, let us know!
-
 ### What is the difference between AmigaVision, MegaAGS and AGS? {#ags}
 
 [You can read more about how AmigaVision compares to other setups here](/vs).
