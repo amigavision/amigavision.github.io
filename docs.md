@@ -468,7 +468,7 @@ Drives:
   Secondary Slave: Disabled
   Floppy Disk Turbo: Off
 System:
-  CPU: 68020
+  CPU: 68020 (or 68030/50Mhz if available)
   D-Cache: OFF
   Chipset: AGA
   ChipRAM: 2M
@@ -488,7 +488,7 @@ Audio & Video:
   RTG Upscaling: Normal
   Stereo mix: 50%
   Audio Filter: Auto(LED)
-  Model: A500
+  Model: A1200
   Paula Output: PWM
 
 ```
