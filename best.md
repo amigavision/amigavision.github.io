@@ -54,7 +54,7 @@ However, it lacks the performance, timing accuracy, and output resolution[^10] f
 
 At the typical asking price, both MiSTer and Raspberry Pi–based solutions outperform it decisively in accuracy, latency, and flexibility.
 
-As for [TheA1200], Retro Games Ltd. would not divulge any specifications of the computer, while still taking pre-order money for many months — which was always a bad sign. Sadly, in December 2026, we were proven right, and got the final confirmation that it is just the same TheA500 Mini hardware (with updated software) in a full-size case with a keyboard.
+As for [TheA1200], Retro Games Ltd. would not divulge any specifications of the computer, while still taking pre-order money for many months — which was always a bad sign. Sadly, in December 2026, we were proven right, and got the final confirmation that it is just the same TheA500 Mini hardware running the underpowered AllWinner H6 chipset (with updated software) in a full-size case with a keyboard.
 
 Both of these products are more properly thought of as a product for a toy store, something you would give to someone that hasn't thought about an Amiga in a long time and wants to spend a short time reconnecting with it — not as a long-term setup. They are not a good or representative Amiga experience.
 
@@ -64,11 +64,13 @@ Both of these products are more properly thought of as a product for a toy store
 
 [A600GS], [A1200NG] *&* A4000NG are Amiga-branded appliances built around software emulation rather than hardware recreation.
 
+A600GS *&* A1200NG use the same underpowered AllWinner H6 series chip as in TheA500 above, and is thus incapable of proper Amiga emulation performance, being around the same performance of the Raspberry Pi 3, while you need a Pi 5 for proper emulation.
+
 All three use UAE-derived emulation running on an underpowered ARM platform, wrapped in a custom Linux environment. While they offer a convenient turn-key experience and a nostalgic physical presentation, they do not provide cycle-accurate OCS/ECS/AGA behavior, or deterministic timing.
 
 As with PC- and Raspberry Pi–based emulation, timing-sensitive games and a significant portion of the demo scene exhibit incorrect behavior, [tearing]/[judder] being the obvious problem — it boots in 60hz by default, but most Amiga games are 50hz, which you have to manually select. Unstable raster effects, audio jitter, and inconsistent scrolling will be the result. Input and output latency are materially higher and less consistent than on FPGA-based platforms.
 
-[A4000NG] has been announced, but is also unlikely to change anything regarding this.
+[A4000NG] has been announced, but is also unlikely to change anything regarding this — likely will be at or slightly above a Raspberry Pi 4 in performance, which is certainly an improvement, but also not fast enough.
 
 From a technical perspective, these systems are best understood as preconfigured emulation boxes rather than authentic Amiga implementations. They offer no meaningful accuracy or latency advantages over a well-configured Raspberry Pi 5, while costing substantially more and offering less flexibility.
 
