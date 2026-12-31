@@ -211,7 +211,7 @@ For the majority of users, MiSTer offers the best balance: Behavior that matches
 
 The MiSTer FPGA platform is an open source project, therefore many hardware options exist. We often get the question of which MiSTer setup to get.
 
-The AmigaVision team recommends the [SuperStation One] — $199 + shipping/tax.
+The AmigaVision team recommends the [SuperStation One] — $249 + shipping/tax.
 
 *Disclaimer: We are not associated with SuperStation One or Retro Remake in any way, and these are not affiliate links — we simply believe this is the best MiSTer FPGA platform available right now.*
 
