@@ -1,9 +1,9 @@
 ---
-title: Best Amiga Available in 2026
-description: You’re interested in getting an Amiga setup for gaming and demo scene use in 2026. What’s the best option?
+title: Best Amiga Available in 2027
+description: You’re interested in getting an Amiga setup for gaming and demo scene use in 2027. What’s the best option?
 ---
 
-This comparison focuses on Amiga gaming and demo scene use in 2026, not nostalgia alone. Our criteria prioritize timing correctness, input/output latency, video and audio fidelity, and long-term practicality — as well as overall delight and fun.
+This comparison focuses on Amiga gaming and demo scene use in 2027, not nostalgia alone. Our criteria prioritize timing correctness, input/output latency, video and audio fidelity, and long-term practicality — as well as overall delight and fun.
 
 Productivity software, AmigaOS “daily driving”, and historical collecting value are intentionally out of scope.
 
@@ -17,8 +17,8 @@ We will cover:
 * [Real Amiga Hardware](#amiga)
 * [MiSTer FPGA](#mister)
 * [Detailed Comparisons](#details)
-* [The Best Amiga in 2026](#best)
-* [The Best *Handheld* Amiga in 2026](#handheld)
+* [The Best Amiga in 2027](#best)
+* [The Best *Handheld* Amiga in 2027](#handheld)
 
 ## Windows / Mac / Linux PC + Emulator {#emulators}
 
@@ -193,7 +193,7 @@ Let's break down the details of the Amiga options available:
 | Nostalgia *&* Authenticity | ⭐⭐<br>⭐⭐ | ⭐<br>⭐⭐ | <br>⭐⭐ | <br>⭐⭐
 {: .feature-compare data-responsive-table="true" }
 
-## The Best Amiga in 2026 is… {#best}
+## The Best Amiga in 2027 is… {#best}
 
 The AmigaVision team owns and actively uses all of the platforms compared here. We maintain multiple real Amigas, several MiSTer setups with both HDMI and analog CRT outputs, Raspberry Pi–based emulation systems, and we regularly use Amiga emulators on Windows, macOS, and Linux. We maintain the AmigaVision setup for all of these platforms.
 
@@ -201,13 +201,13 @@ These conclusions are based on long-term, day-to-day use rather than theory.
 
 Nothing fully replaces the feel and emotional impact of a real Amiga connected to a CRT, and original hardware will always be special.
 
-But in 2026, the “Best Amiga” is not just about authenticity — it is about accuracy *and* usability. Real hardware is expensive, complex, and increasingly fragile, which makes it difficult to recommend for most people.
+But in 2027, the “Best Amiga” is not just about authenticity — it is about accuracy *and* usability. Real hardware is expensive, complex, and increasingly fragile, which makes it difficult to recommend for most people.
 
 For the majority of users, MiSTer offers the best balance: Behavior that matches real hardware where it matters, combined with modern convenience, reliability, and low maintenance, without the trade-offs of emulation, at a reasonable price.
 
-**If you want the most accurate, low-latency, low-maintenance, delightful and fun Amiga experience in 2026, MiSTer is the best choice for most users.**
+**If you want the most accurate, low-latency, low-maintenance, delightful and fun Amiga experience in 2027, MiSTer is the best choice for most users.**
 
-## What’s the Best MiSTer in 2026? {#best-mister}
+## What’s the Best MiSTer in 2027? {#best-mister}
 
 The MiSTer FPGA platform is an open source project, therefore many hardware options exist. We often get the question of which MiSTer setup to get.
 
@@ -226,7 +226,7 @@ It also has Bluetooth, Wi-Fi *&* NFC support built-in, offering maximum controll
 
 ---
 
-## Best *Handheld* Amiga in 2026 {#handheld}
+## Best *Handheld* Amiga in 2027 {#handheld}
 
 Do you want to take your [AmigaVision] setup on the road — or maybe just relax and play some games and demoscene productions while in the couch or on the patio with a cold beverage on a summer day?
 
